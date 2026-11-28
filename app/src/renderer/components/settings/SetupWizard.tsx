@@ -33,7 +33,7 @@ export function SetupWizard({ onConnected }: Props) {
         {/* Logo */}
         <div className="text-center mb-8">
           <div className="text-5xl font-black text-green-500 tracking-tight mb-2">
-            🦔 STARLING
+            Starling
           </div>
           <p className="text-slate-400 text-sm">Your social media, your server.</p>
         </div>

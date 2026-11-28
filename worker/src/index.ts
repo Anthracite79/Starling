@@ -33,7 +33,7 @@ async function main() {
   const host = process.env.HOST ?? '0.0.0.0'
 
   await app.listen({ port, host })
-  console.log(`\n🦔 STARLING Worker running on http://${host}:${port}`)
+  console.log(`\nStarling worker running on http://${host}:${port}`)
   console.log(`   Pair the desktop app with: http://YOUR_DOMAIN:${port} + the API_KEY above\n`)
 }
 

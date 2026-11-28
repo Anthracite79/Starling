@@ -29,7 +29,7 @@
   },
   "build": {
     "appId": "app.starling.social",
-    "productName": "STARLING",
+    "productName": "Starling",
     "mac": {
       "category": "public.app-category.social-networking",
       "icon": "resources/icon.icns"
