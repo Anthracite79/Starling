@@ -1,0 +1,37 @@
+services:
+  worker:
+    image: node:20-slim
+    working_dir: /app
+    volumes:
+      - .:/app
+      - starling_data:/app/data
+    environment:
+      - NODE_ENV=production
+      - DB_PATH=/app/data/starling-worker.db
+      - PORT=3377
+      # Set these in a .env file alongside this docker-compose.yml:
+      # WORKER_SECRET=<32+ char random string>
+      # API_KEY=<random string — paste into desktop app>
+      # WORKER_URL=https://your-domain.com  (used in OAuth redirect URIs)
+    env_file:
+      - .env
+    ports:
+      - "3377:3377"
+    command: sh -c "npm install --omit=dev && node dist/index.js"
+    restart: unless-stopped
+
+  caddy:
+    image: caddy:2-alpine
+    ports:
+      - "80:80"
+      - "443:443"
+    volumes:
+      - ./Caddyfile:/etc/caddy/Caddyfile
+      - caddy_data:/data
+      - caddy_config:/config
+    restart: unless-stopped
+
+volumes:
+  starling_data:
+  caddy_data:
+  caddy_config:

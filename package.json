@@ -1,0 +1,17 @@
+{
+  "name": "starling",
+  "private": true,
+  "version": "0.1.0",
+  "packageManager": "pnpm@9.0.0",
+  "scripts": {
+    "dev:worker": "pnpm --filter ./worker dev",
+    "dev:app": "pnpm --filter ./app dev",
+    "build:worker": "pnpm build:packages && pnpm --filter ./worker build",
+    "build:app": "pnpm build:packages && pnpm --filter ./app build",
+    "build:packages": "pnpm --filter @starling/shared build && pnpm --filter @starling/connectors build"
+  },
+  "devDependencies": {
+    "typescript": "^5.4.0"
+  },
+  "license": "MIT"
+}
