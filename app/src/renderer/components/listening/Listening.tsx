@@ -174,7 +174,7 @@ export function Listening({ accounts }: Props) {
           <h2 className="text-sm font-bold text-white">Keywords</h2>
           <button
             onClick={() => setShowAddForm(v => !v)}
-            className="text-xs text-green-400 hover:text-green-300 font-medium"
+            className="text-xs text-indigo-400 hover:text-indigo-300 font-medium"
           >
             + Add
           </button>
@@ -188,7 +188,7 @@ export function Listening({ accounts }: Props) {
               value={newKeyword}
               onChange={e => setNewKeyword(e.target.value)}
               placeholder="Keyword or phrase"
-              className="w-full bg-slate-900 border border-slate-600 rounded-lg px-3 py-2 text-slate-100 placeholder-slate-500 text-sm focus:outline-none focus:ring-2 focus:ring-green-500"
+              className="w-full bg-slate-900 border border-slate-600 rounded-lg px-3 py-2 text-slate-100 placeholder-slate-500 text-sm focus:outline-none focus:ring-2 focus:ring-indigo-500"
             />
             <div className="flex flex-wrap gap-1">
               {ALL_PLATFORMS.map(p => (
@@ -222,7 +222,7 @@ export function Listening({ accounts }: Props) {
         <div className="flex-1 overflow-y-auto">
           {loading ? (
             <div className="flex justify-center py-8">
-              <div className="w-6 h-6 border-4 border-slate-600 border-t-green-500 rounded-full animate-spin" />
+              <div className="w-6 h-6 border-4 border-slate-600 border-t-indigo-500 rounded-full animate-spin" />
             </div>
           ) : error ? (
             <p className="text-red-400 text-xs p-4">{error}</p>
@@ -278,7 +278,7 @@ export function Listening({ accounts }: Props) {
             <div className="flex-1 overflow-y-auto p-4 space-y-3">
               {hitsLoading ? (
                 <div className="flex justify-center py-12">
-                  <div className="w-8 h-8 border-4 border-slate-600 border-t-green-500 rounded-full animate-spin" />
+                  <div className="w-8 h-8 border-4 border-slate-600 border-t-indigo-500 rounded-full animate-spin" />
                 </div>
               ) : hits.length === 0 ? (
                 <p className="text-slate-500 text-sm text-center py-12">No hits yet.</p>
@@ -311,7 +311,7 @@ export function Listening({ accounts }: Props) {
                           onChange={e => setReplyText(e.target.value)}
                           placeholder="Write a reply…"
                           rows={2}
-                          className="w-full bg-slate-900 border border-slate-600 rounded-lg px-3 py-2 text-slate-100 placeholder-slate-500 text-sm resize-none focus:outline-none focus:ring-2 focus:ring-green-500"
+                          className="w-full bg-slate-900 border border-slate-600 rounded-lg px-3 py-2 text-slate-100 placeholder-slate-500 text-sm resize-none focus:outline-none focus:ring-2 focus:ring-indigo-500"
                         />
                         <div className="flex gap-2">
                           <Button variant="primary" size="sm" loading={replying} onClick={() => handleReply(hit)} disabled={!replyText.trim()}>
@@ -325,7 +325,7 @@ export function Listening({ accounts }: Props) {
                     ) : (
                       <button
                         onClick={() => setReplyHitId(hit.id)}
-                        className="text-xs text-green-400 hover:text-green-300 font-medium transition-colors"
+                        className="text-xs text-indigo-400 hover:text-indigo-300 font-medium transition-colors"
                       >
                         Reply
                       </button>

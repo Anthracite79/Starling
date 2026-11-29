@@ -144,7 +144,7 @@ export function Calendar({ accounts, onNewPost, onEditPost }: Props) {
         <div className="flex-1 overflow-y-auto p-4">
           {loading ? (
             <div className="flex justify-center py-12">
-              <div className="w-8 h-8 border-4 border-slate-600 border-t-green-500 rounded-full animate-spin" />
+              <div className="w-8 h-8 border-4 border-slate-600 border-t-indigo-500 rounded-full animate-spin" />
             </div>
           ) : error ? (
             <p className="text-red-400 text-sm p-4">{error}</p>
@@ -180,14 +180,14 @@ export function Calendar({ accounts, onNewPost, onEditPost }: Props) {
                       className={[
                         'aspect-square flex flex-col items-center pt-1.5 rounded-lg text-sm transition-colors relative',
                         isSelected
-                          ? 'bg-slate-700 ring-2 ring-green-500'
+                          ? 'bg-slate-700 ring-2 ring-indigo-500'
                           : 'hover:bg-slate-800',
                         isToday ? 'font-bold' : '',
                       ].join(' ')}
                     >
                       <span className={[
                         'w-6 h-6 flex items-center justify-center rounded-full text-xs',
-                        isToday ? 'bg-green-500 text-white' : 'text-slate-300',
+                        isToday ? 'bg-indigo-500 text-white' : 'text-slate-300',
                       ].join(' ')}>
                         {day}
                       </span>

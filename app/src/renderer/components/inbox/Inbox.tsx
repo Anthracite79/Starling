@@ -115,7 +115,7 @@ export function Inbox({ accounts }: Props) {
               className={[
                 'px-2.5 py-1 rounded-lg text-xs font-medium transition-colors capitalize',
                 filter === f
-                  ? 'bg-green-500 text-white'
+                  ? 'bg-indigo-500 text-white'
                   : 'text-slate-400 hover:text-slate-200 hover:bg-slate-700',
               ].join(' ')}
             >
@@ -128,7 +128,7 @@ export function Inbox({ accounts }: Props) {
         <div className="flex-1 overflow-y-auto">
           {loading ? (
             <div className="flex justify-center py-12">
-              <div className="w-8 h-8 border-4 border-slate-600 border-t-green-500 rounded-full animate-spin" />
+              <div className="w-8 h-8 border-4 border-slate-600 border-t-indigo-500 rounded-full animate-spin" />
             </div>
           ) : error ? (
             <p className="text-red-400 text-sm p-4">{error}</p>
@@ -142,7 +142,7 @@ export function Inbox({ accounts }: Props) {
                 className={[
                   'w-full text-left px-4 py-3 border-b border-slate-800 transition-colors',
                   selected?.id === item.id ? 'bg-slate-700' : 'hover:bg-slate-800',
-                  !item.read ? 'border-l-2 border-l-green-500' : '',
+                  !item.read ? 'border-l-2 border-l-indigo-500' : '',
                 ].join(' ')}
               >
                 <div className="flex items-start gap-2.5">
@@ -164,7 +164,7 @@ export function Inbox({ accounts }: Props) {
                     <p className="text-xs text-slate-600 mt-1">{relativeTime(item.createdAt)}</p>
                   </div>
                   {!item.read && (
-                    <div className="w-1.5 h-1.5 rounded-full bg-green-500 flex-shrink-0 mt-1" />
+                    <div className="w-1.5 h-1.5 rounded-full bg-indigo-500 flex-shrink-0 mt-1" />
                   )}
                 </div>
               </button>
@@ -210,7 +210,7 @@ export function Inbox({ accounts }: Props) {
               onChange={e => setReplyText(e.target.value)}
               placeholder={`Reply to ${selected.authorHandle}…`}
               rows={3}
-              className="w-full bg-slate-800 border border-slate-600 rounded-xl px-4 py-3 text-slate-100 placeholder-slate-500 text-sm resize-none focus:outline-none focus:ring-2 focus:ring-green-500 mb-3"
+              className="w-full bg-slate-800 border border-slate-600 rounded-xl px-4 py-3 text-slate-100 placeholder-slate-500 text-sm resize-none focus:outline-none focus:ring-2 focus:ring-indigo-500 mb-3"
             />
             <div className="flex justify-end">
               <Button

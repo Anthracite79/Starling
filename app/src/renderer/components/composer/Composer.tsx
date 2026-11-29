@@ -39,7 +39,7 @@ function Toast({ message, onDone }: { message: string; onDone: () => void }) {
     return () => clearTimeout(t)
   }, [onDone])
   return (
-    <div className="fixed bottom-6 right-6 z-50 bg-green-600 text-white px-4 py-3 rounded-xl shadow-2xl flex items-center gap-2 text-sm font-medium">
+    <div className="fixed bottom-6 right-6 z-50 bg-indigo-600 text-white px-4 py-3 rounded-xl shadow-2xl flex items-center gap-2 text-sm font-medium">
       <svg className="w-4 h-4" fill="none" viewBox="0 0 24 24" stroke="currentColor">
         <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M5 13l4 4L19 7" />
       </svg>
@@ -199,7 +199,7 @@ export function Composer({ accounts, onPublished }: Props) {
                           type="checkbox"
                           checked={selectedAccounts.has(acc.id)}
                           onChange={() => toggleAccount(acc.id)}
-                          className="w-4 h-4 rounded border-slate-600 bg-slate-700 text-green-500 focus:ring-green-500 focus:ring-offset-slate-800"
+                          className="w-4 h-4 rounded border-slate-600 bg-slate-700 text-indigo-500 focus:ring-indigo-500 focus:ring-offset-slate-800"
                         />
                         <span className="text-sm text-slate-300 group-hover:text-white transition-colors">
                           {acc.handle}
@@ -218,13 +218,13 @@ export function Composer({ accounts, onPublished }: Props) {
           <div className="flex items-center gap-3 mb-3">
             <button
               onClick={() => setScheduleMode('now')}
-              className={`px-3 py-1.5 rounded-lg text-sm font-medium transition-colors ${scheduleMode === 'now' ? 'bg-green-500 text-white' : 'text-slate-400 hover:text-slate-200'}`}
+              className={`px-3 py-1.5 rounded-lg text-sm font-medium transition-colors ${scheduleMode === 'now' ? 'bg-indigo-500 text-white' : 'text-slate-400 hover:text-slate-200'}`}
             >
               Post now
             </button>
             <button
               onClick={() => setScheduleMode('schedule')}
-              className={`px-3 py-1.5 rounded-lg text-sm font-medium transition-colors ${scheduleMode === 'schedule' ? 'bg-green-500 text-white' : 'text-slate-400 hover:text-slate-200'}`}
+              className={`px-3 py-1.5 rounded-lg text-sm font-medium transition-colors ${scheduleMode === 'schedule' ? 'bg-indigo-500 text-white' : 'text-slate-400 hover:text-slate-200'}`}
             >
               Schedule
             </button>
@@ -234,7 +234,7 @@ export function Composer({ accounts, onPublished }: Props) {
               type="datetime-local"
               value={scheduledAt}
               onChange={e => setScheduledAt(e.target.value)}
-              className="bg-slate-900 border border-slate-600 rounded-lg px-3 py-2 text-slate-100 text-sm focus:outline-none focus:ring-2 focus:ring-green-500 w-full"
+              className="bg-slate-900 border border-slate-600 rounded-lg px-3 py-2 text-slate-100 text-sm focus:outline-none focus:ring-2 focus:ring-indigo-500 w-full"
             />
           )}
         </div>
@@ -266,7 +266,7 @@ export function Composer({ accounts, onPublished }: Props) {
                     onChange={e => setOverrides(prev => ({ ...prev, [platform]: e.target.value }))}
                     placeholder={`Override text for ${PLATFORM_LABELS[platform] ?? platform}…`}
                     rows={2}
-                    className="w-full bg-slate-900 border border-slate-600 rounded-lg px-3 py-2 text-slate-100 placeholder-slate-500 text-sm resize-none focus:outline-none focus:ring-2 focus:ring-green-500"
+                    className="w-full bg-slate-900 border border-slate-600 rounded-lg px-3 py-2 text-slate-100 placeholder-slate-500 text-sm resize-none focus:outline-none focus:ring-2 focus:ring-indigo-500"
                   />
                 </div>
               ))}

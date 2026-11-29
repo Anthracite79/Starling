@@ -65,14 +65,14 @@ function ConnectBluesky({ onSuccess }: ConnectBlueskyProps) {
         value={handle}
         onChange={e => setHandle(e.target.value)}
         placeholder="@you.bsky.social"
-        className="w-full bg-slate-900 border border-slate-600 rounded-lg px-3 py-2 text-slate-100 placeholder-slate-500 focus:outline-none focus:ring-2 focus:ring-green-500 text-sm"
+        className="w-full bg-slate-900 border border-slate-600 rounded-lg px-3 py-2 text-slate-100 placeholder-slate-500 focus:outline-none focus:ring-2 focus:ring-indigo-500 text-sm"
       />
       <input
         type="password"
         value={password}
         onChange={e => setPassword(e.target.value)}
         placeholder="App password"
-        className="w-full bg-slate-900 border border-slate-600 rounded-lg px-3 py-2 text-slate-100 placeholder-slate-500 focus:outline-none focus:ring-2 focus:ring-green-500 text-sm"
+        className="w-full bg-slate-900 border border-slate-600 rounded-lg px-3 py-2 text-slate-100 placeholder-slate-500 focus:outline-none focus:ring-2 focus:ring-indigo-500 text-sm"
       />
       {error && <p className="text-red-400 text-xs">{error}</p>}
       <Button variant="primary" size="sm" loading={loading} onClick={handleConnect} disabled={!handle || !password}>
@@ -113,21 +113,21 @@ function ConnectMastodon({ onSuccess }: ConnectMastodonProps) {
         value={instanceUrl}
         onChange={e => setInstanceUrl(e.target.value)}
         placeholder="https://mastodon.social"
-        className="w-full bg-slate-900 border border-slate-600 rounded-lg px-3 py-2 text-slate-100 placeholder-slate-500 focus:outline-none focus:ring-2 focus:ring-green-500 text-sm"
+        className="w-full bg-slate-900 border border-slate-600 rounded-lg px-3 py-2 text-slate-100 placeholder-slate-500 focus:outline-none focus:ring-2 focus:ring-indigo-500 text-sm"
       />
       <input
         type="text"
         value={clientId}
         onChange={e => setClientId(e.target.value)}
         placeholder="Client ID"
-        className="w-full bg-slate-900 border border-slate-600 rounded-lg px-3 py-2 text-slate-100 placeholder-slate-500 focus:outline-none focus:ring-2 focus:ring-green-500 text-sm"
+        className="w-full bg-slate-900 border border-slate-600 rounded-lg px-3 py-2 text-slate-100 placeholder-slate-500 focus:outline-none focus:ring-2 focus:ring-indigo-500 text-sm"
       />
       <input
         type="password"
         value={clientSecret}
         onChange={e => setClientSecret(e.target.value)}
         placeholder="Client Secret"
-        className="w-full bg-slate-900 border border-slate-600 rounded-lg px-3 py-2 text-slate-100 placeholder-slate-500 focus:outline-none focus:ring-2 focus:ring-green-500 text-sm"
+        className="w-full bg-slate-900 border border-slate-600 rounded-lg px-3 py-2 text-slate-100 placeholder-slate-500 focus:outline-none focus:ring-2 focus:ring-indigo-500 text-sm"
       />
       {error && <p className="text-red-400 text-xs">{error}</p>}
       <Button variant="primary" size="sm" loading={loading} onClick={handleConnect} disabled={!instanceUrl || !clientId || !clientSecret}>
@@ -162,20 +162,20 @@ function ConnectFacebook({ onSuccess }: ConnectFacebookProps) {
 
   return (
     <div className="space-y-3">
-      <p className="text-xs text-slate-400">Create a Meta Developer App, add the Facebook Login product, and set the redirect URI to your worker's <code className="bg-slate-800 text-green-400 px-1 rounded">https://your-worker/oauth/callback</code>.</p>
+      <p className="text-xs text-slate-400">Create a Meta Developer App, add the Facebook Login product, and set the redirect URI to your worker's <code className="bg-slate-800 text-indigo-400 px-1 rounded">https://your-worker/oauth/callback</code>.</p>
       <input
         type="text"
         value={clientId}
         onChange={e => setClientId(e.target.value)}
         placeholder="App ID"
-        className="w-full bg-slate-900 border border-slate-600 rounded-lg px-3 py-2 text-slate-100 placeholder-slate-500 focus:outline-none focus:ring-2 focus:ring-green-500 text-sm"
+        className="w-full bg-slate-900 border border-slate-600 rounded-lg px-3 py-2 text-slate-100 placeholder-slate-500 focus:outline-none focus:ring-2 focus:ring-indigo-500 text-sm"
       />
       <input
         type="password"
         value={clientSecret}
         onChange={e => setClientSecret(e.target.value)}
         placeholder="App Secret"
-        className="w-full bg-slate-900 border border-slate-600 rounded-lg px-3 py-2 text-slate-100 placeholder-slate-500 focus:outline-none focus:ring-2 focus:ring-green-500 text-sm"
+        className="w-full bg-slate-900 border border-slate-600 rounded-lg px-3 py-2 text-slate-100 placeholder-slate-500 focus:outline-none focus:ring-2 focus:ring-indigo-500 text-sm"
       />
       {error && <p className="text-red-400 text-xs">{error}</p>}
       <Button variant="primary" size="sm" loading={loading} onClick={handleConnect} disabled={!clientId || !clientSecret}>
@@ -266,7 +266,7 @@ export function Settings({ accounts, onAccountsChange }: Props) {
               <li key={acc.id} className="flex items-center gap-3 p-3 bg-slate-900/50 rounded-lg">
                 <PlatformBadge platform={acc.platform} />
                 <span className="flex-1 text-sm text-slate-200 truncate">{acc.handle}</span>
-                <span className={`text-xs px-2 py-0.5 rounded-full ${acc.status === 'active' ? 'bg-green-900/40 text-green-400' : 'bg-red-900/40 text-red-400'}`}>
+                <span className={`text-xs px-2 py-0.5 rounded-full ${acc.status === 'active' ? 'bg-indigo-900/40 text-indigo-400' : 'bg-red-900/40 text-red-400'}`}>
                   {acc.status ?? 'active'}
                 </span>
                 <Button

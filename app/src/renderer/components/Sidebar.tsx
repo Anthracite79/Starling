@@ -138,14 +138,14 @@ export function Sidebar({ activeView, onNavigate, accounts, inboxUnread }: Props
               ].join(' ')}
             >
               {isActive && (
-                <span className="absolute left-0 top-1/2 -translate-y-1/2 w-0.5 h-5 bg-green-500 rounded-r-full" />
+                <span className="absolute left-0 top-1/2 -translate-y-1/2 w-0.5 h-5 bg-indigo-500 rounded-r-full" />
               )}
-              <span className={isActive ? 'text-green-400' : 'text-slate-500 group-hover:text-slate-300'}>
+              <span className={isActive ? 'text-indigo-400' : 'text-slate-500 group-hover:text-slate-300'}>
                 {item.icon}
               </span>
               <span className="flex-1 text-left">{item.label}</span>
               {item.view === 'inbox' && inboxUnread > 0 && (
-                <span className="bg-green-500 text-white text-xs font-bold rounded-full min-w-[18px] h-[18px] flex items-center justify-center px-1">
+                <span className="bg-indigo-500 text-white text-xs font-bold rounded-full min-w-[18px] h-[18px] flex items-center justify-center px-1">
                   {inboxUnread > 99 ? '99+' : inboxUnread}
                 </span>
               )}

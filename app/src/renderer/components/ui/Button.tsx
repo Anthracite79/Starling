@@ -12,7 +12,7 @@ interface ButtonProps extends React.ButtonHTMLAttributes<HTMLButtonElement> {
 
 const variantClasses: Record<Variant, string> = {
   primary:
-    'bg-green-500 hover:bg-green-400 text-white border border-green-500 hover:border-green-400 disabled:bg-green-800 disabled:border-green-800 disabled:text-green-500',
+    'bg-indigo-500 hover:bg-indigo-400 text-white border border-indigo-500 hover:border-indigo-400 disabled:bg-indigo-800 disabled:border-indigo-800 disabled:text-indigo-200',
   secondary:
     'bg-slate-700 hover:bg-slate-600 text-slate-100 border border-slate-600 hover:border-slate-500 disabled:opacity-50',
   ghost:
@@ -39,7 +39,7 @@ export function Button({
       {...props}
       disabled={disabled || loading}
       className={[
-        'inline-flex items-center justify-center font-medium rounded-lg transition-colors focus:outline-none focus:ring-2 focus:ring-green-500 focus:ring-offset-2 focus:ring-offset-slate-900 cursor-pointer',
+        'inline-flex items-center justify-center font-medium rounded-lg transition-colors focus:outline-none focus:ring-2 focus:ring-indigo-500 focus:ring-offset-2 focus:ring-offset-slate-900 cursor-pointer',
         variantClasses[variant],
         sizeClasses[size],
         className,

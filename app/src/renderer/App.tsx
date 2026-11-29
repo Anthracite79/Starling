@@ -16,7 +16,7 @@ type View = 'compose' | 'calendar' | 'inbox' | 'analytics' | 'listening' | 'sett
 function Spinner() {
   return (
     <div className="flex items-center justify-center h-screen bg-slate-900">
-      <div className="w-10 h-10 border-4 border-slate-700 border-t-green-500 rounded-full animate-spin" />
+      <div className="w-10 h-10 border-4 border-slate-700 border-t-indigo-500 rounded-full animate-spin" />
     </div>
   )
 }

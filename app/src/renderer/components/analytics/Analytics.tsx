@@ -99,7 +99,7 @@ export function Analytics({ accounts }: Props) {
         <select
           value={selectedAccountId}
           onChange={e => setSelectedAccountId(e.target.value)}
-          className="bg-slate-800 border border-slate-600 rounded-lg px-3 py-1.5 text-slate-200 text-sm focus:outline-none focus:ring-2 focus:ring-green-500"
+          className="bg-slate-800 border border-slate-600 rounded-lg px-3 py-1.5 text-slate-200 text-sm focus:outline-none focus:ring-2 focus:ring-indigo-500"
         >
           <option value="all">All accounts</option>
           {accounts.map(acc => (
@@ -112,7 +112,7 @@ export function Analytics({ accounts }: Props) {
 
       {loading ? (
         <div className="flex justify-center py-16">
-          <div className="w-8 h-8 border-4 border-slate-600 border-t-green-500 rounded-full animate-spin" />
+          <div className="w-8 h-8 border-4 border-slate-600 border-t-indigo-500 rounded-full animate-spin" />
         </div>
       ) : error ? (
         <p className="text-red-400 text-sm">{error}</p>
@@ -137,7 +137,7 @@ export function Analytics({ accounts }: Props) {
                     <span className="text-xs text-slate-500">{day.total > 0 ? day.total : ''}</span>
                     <div className="w-full bg-slate-700 rounded-t-sm" style={{ height: '100px' }}>
                       <div
-                        className="w-full bg-green-500 rounded-t-sm transition-all duration-500"
+                        className="w-full bg-indigo-500 rounded-t-sm transition-all duration-500"
                         style={{ height: `${pct}%`, marginTop: `${100 - pct}%` }}
                       />
                     </div>

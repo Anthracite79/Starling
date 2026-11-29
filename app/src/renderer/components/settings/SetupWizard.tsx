@@ -32,7 +32,7 @@ export function SetupWizard({ onConnected }: Props) {
       <div className="w-full max-w-lg bg-slate-800 rounded-2xl border border-slate-700 shadow-2xl p-8">
         {/* Logo */}
         <div className="text-center mb-8">
-          <div className="text-5xl font-black text-green-500 tracking-tight mb-2">
+          <div className="text-5xl font-black text-indigo-500 tracking-tight mb-2">
             Starling
           </div>
           <p className="text-slate-400 text-sm">Your social media, your server.</p>
@@ -49,7 +49,7 @@ export function SetupWizard({ onConnected }: Props) {
               value={workerUrl}
               onChange={e => setWorkerUrl(e.target.value)}
               placeholder="https://starling.yourdomain.com"
-              className="w-full bg-slate-900 border border-slate-600 rounded-lg px-3 py-2 text-slate-100 placeholder-slate-500 focus:outline-none focus:ring-2 focus:ring-green-500 focus:border-transparent text-sm"
+              className="w-full bg-slate-900 border border-slate-600 rounded-lg px-3 py-2 text-slate-100 placeholder-slate-500 focus:outline-none focus:ring-2 focus:ring-indigo-500 focus:border-transparent text-sm"
             />
           </div>
 
@@ -63,7 +63,7 @@ export function SetupWizard({ onConnected }: Props) {
                 value={apiKey}
                 onChange={e => setApiKey(e.target.value)}
                 placeholder="sk-..."
-                className="w-full bg-slate-900 border border-slate-600 rounded-lg px-3 py-2 pr-10 text-slate-100 placeholder-slate-500 focus:outline-none focus:ring-2 focus:ring-green-500 focus:border-transparent text-sm"
+                className="w-full bg-slate-900 border border-slate-600 rounded-lg px-3 py-2 pr-10 text-slate-100 placeholder-slate-500 focus:outline-none focus:ring-2 focus:ring-indigo-500 focus:border-transparent text-sm"
               />
               <button
                 type="button"
@@ -108,7 +108,7 @@ export function SetupWizard({ onConnected }: Props) {
         <div className="mt-6 p-4 bg-slate-900/50 rounded-lg border border-slate-700">
           <p className="text-slate-400 text-xs leading-relaxed">
             Run the worker on your own server with{' '}
-            <code className="bg-slate-800 text-green-400 px-1.5 py-0.5 rounded text-xs">
+            <code className="bg-slate-800 text-indigo-400 px-1.5 py-0.5 rounded text-xs">
               docker compose up -d
             </code>
             . Then paste the URL and your API key above.
