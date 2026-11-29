@@ -4,6 +4,8 @@
 <p align="center"><b>A pay-nothing social media manager that you host yourself.</b></p>
 <p align="center">Free · Open source (MIT) · macOS + Docker</p>
 
+<p align="center"><img src="brand/screenshot.png" width="760" alt="Screenshot"></p>
+
 Starling is a social media manager in two halves: a polished macOS app where you write, schedule and read, and a tiny worker you run on any cheap server or home box. The worker holds your tokens and publishes on time, even when your laptop is shut.
 
 ## Who it's for
